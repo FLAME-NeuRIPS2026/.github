@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://flame-neurips2026.github.io"><img src="assets/banner.jpg" width="100%" alt="FLAME: Adaptive Mixture-of-Experts for Continual Multimodal Multi-Task Learning"></a>
+  <a href="https://flame-neurips2026.github.io/?ref=github-org"><img src="assets/banner.jpg" width="100%" alt="FLAME: Adaptive Mixture-of-Experts for Continual Multimodal Multi-Task Learning"></a>
 </p>
 
 <p align="center"><b>NeurIPS 2026</b></p>
@@ -10,14 +10,13 @@ Xing Han<sup>1*</sup> · Shravan Chaudhari<sup>1*</sup> · Tanvi Ranade<sup>1</s
 </p>
 
 <h3 align="center">
-<a href="https://flame-neurips2026.github.io">Project page</a> ·
-<a href="https://flame-neurips2026.github.io/paper.pdf">Paper</a> ·
-<a href="https://github.com/FLAME-NeuRIPS2026/FLAME">Code</a> ·
-<a href="https://flame-neurips2026.github.io/#teaser">Teaser</a> ·
-<a href="https://flame-neurips2026.github.io/#video">5-minute video</a>
+<a href="https://flame-neurips2026.github.io/?ref=github-org">Project page</a> ·
+<a href="https://flame-neurips2026.github.io/arxiv/?ref=github-org">arXiv</a> ·
+<a href="https://flame-neurips2026.github.io/code/?ref=github-org">Code</a> ·
+<a href="https://flame-neurips2026.github.io/?ref=github-org#teaser">Teaser</a>
 </h3>
 
-<p align="center"><a href="https://flame-neurips2026.github.io/#teaser"><img src="assets/teaser_thumb.jpg" width="760" alt="Watch the 2:20 teaser on the project page"></a></p>
+<p align="center"><a href="https://flame-neurips2026.github.io/?ref=github-org#teaser"><img src="assets/teaser_thumb.jpg" width="760" alt="Watch the 2:20 teaser on the project page"></a></p>
 
 ## Overview
 
@@ -44,15 +43,17 @@ Clinical prediction tasks rarely use the same inputs, and after a model is deplo
 
 - **Beyond healthcare.** On OLMoE-1B-7B, a mixture-of-experts language model learning five text tasks in sequence, FLAME-CL matches one adapter per task (28.0 against 28.1 on average) with zero forgetting and 3.7 times fewer parameters. On a stream that interleaves video–audio–text tasks with clinical ones, every task stays within 0.01 AUROC of its first-learned value.
 
-More results, interactive charts and the theory are on the [project page](https://flame-neurips2026.github.io).
+More results, interactive charts and the theory are on the [project page](https://flame-neurips2026.github.io/?ref=github-org).
 
 ## Citation
 
 ```bibtex
-@inproceedings{han2026flame,
-  title     = {{FLAME}: Adaptive Mixture-of-Experts for Continual Multimodal Multi-Task Learning},
-  author    = {Han, Xing and Chaudhari, Shravan and Ranade, Tanvi and Chellappa, Rama and Saria, Suchi},
-  booktitle = {Advances in Neural Information Processing Systems},
-  year      = {2026}
+@inproceedings{
+han2026flame,
+title={{FLAME}: Adaptive Mixture-of-Experts for Continual Multimodal Multi-Task Learning},
+author={Xing Han and Shravan S Chaudhari and Tanvi Ranade and Rama Chellappa and Suchi Saria},
+booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
+year={2026},
+url={https://openreview.net/forum?id=5NwsnKcAvg}
 }
 ```
