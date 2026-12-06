@@ -13,7 +13,8 @@ Xing Han<sup>1*</sup> · Shravan Chaudhari<sup>1*</sup> · Tanvi Ranade<sup>1</s
 <a href="https://flame-neurips2026.github.io/?ref=github-org">Project page</a> ·
 <a href="https://flame-neurips2026.github.io/arxiv/?ref=github-org">arXiv</a> ·
 <a href="https://flame-neurips2026.github.io/code/?ref=github-org">Code</a> ·
-<a href="https://flame-neurips2026.github.io/?ref=github-org#teaser">Teaser</a>
+<a href="https://flame-neurips2026.github.io/?ref=github-org#teaser">Teaser</a> ·
+<a href="https://flame-neurips2026.github.io/video/?ref=github-org">5-minute video</a>
 </h3>
 
 <p align="center"><a href="https://flame-neurips2026.github.io/?ref=github-org#teaser"><img src="assets/teaser_thumb.jpg" width="760" alt="Watch the 2:20 teaser on the project page"></a></p>
